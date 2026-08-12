@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>My Web Page</title>
+         <script src="excercise.js"></script>
+
+    </head>
+    <body>
+<h1>Student Marks</h1>
+
+<form id="studentForm">
+  <label for="studentName">Student Name</label>
+  <input type="text" id="studentName" name="studentName" required />
+
+  <label for="studentMarks">Marks</label>
+  <input type="number" id="studentMarks" name="studentMarks" min="0" max="100" required />
+
+  <button type="submit">Add Student</button>
+</form>
+
+<h2>Students</h2>
+<ul id="studentList"></ul>
+
+<h2>Average</h2>
+<p id="averageMark">0</p>
+    </body>
+</html>

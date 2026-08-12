@@ -1,0 +1,27 @@
+{
+  "[javascript]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.quickSuggestions": {
+      "other": false,
+      "comments": false,
+      "strings": false
+    },
+    "editor.wordBasedSuggestions": "off"
+  },
+  "[javascriptreact]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.quickSuggestions": {
+      "other": false,
+      "comments": false,
+      "strings": false
+    },
+    "editor.wordBasedSuggestions": "off"
+  },
+  "github.copilot.enable": {
+    "*": true,
+    "javascript": false,
+    "javascriptreact": false
+  }
+}
